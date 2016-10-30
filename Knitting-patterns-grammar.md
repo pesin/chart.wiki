@@ -1,14 +1,14 @@
 #Basic knitting grammar
 ##Terminals:
-K - knit one
-P - purl one
-K{n}tog - n>1 - knit n together
-P{n}tog - n>1 - purl n together
-YO - yarn over
-SK - slip knitwise
-SP - slip purlwise
-MK - make knit
-MP - make purl
+* K - knit one
+* P - purl one
+* K{n}tog - n>1 - knit n together
+* P{n}tog - n>1 - purl n together
+* YO - yarn over
+* SK - slip knitwise
+* SP - slip purlwise
+* MK - make knit
+* MP - make purl
 
 *cables?*
 
