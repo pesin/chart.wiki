@@ -13,6 +13,8 @@
 * Bind off P
 * Cast on
 
+[1] proposes to reduce the number of terminals, but I'm looking for readability, and not necessary for reduced complexity.
+
 *how to express cables?*
 
 *also, crazy stuff like wrapover*
@@ -22,4 +24,4 @@
 - Pattern -> CastOn* [Turn] Row*
 
 #References
-1. [https://jofrhwld.github.io/papers/knitting.pdf](https://jofrhwld.github.io/papers/knitting.pdf)
+1. [Josef Fruehwald, Prolegomena to a Grammar of Knitting](https://jofrhwld.github.io/papers/knitting.pdf)
