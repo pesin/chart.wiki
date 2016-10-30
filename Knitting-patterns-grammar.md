@@ -12,7 +12,7 @@
 * Bind off P
 * Cast on
 
-[1] proposes to reduce the number of terminals, but I'm looking for readability, and not necessary for reduced complexity.
+[1] proposes to reduce the number of terminals, trying to see if this will work.
 
 *how to express cables?*
 
