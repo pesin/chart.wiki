@@ -20,3 +20,6 @@
 ##Rules
 - Row -> T* [Turn]
 - Pattern -> CastOn* [Turn] Row*
+
+#References
+1. [https://jofrhwld.github.io/papers/knitting.pdf](https://jofrhwld.github.io/papers/knitting.pdf)
