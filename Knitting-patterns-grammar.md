@@ -15,6 +15,8 @@
 
 *how to express cables?*
 
+*also, crazy stuff like wrapover*
+
 ##Rules
 - Row -> T* [Turn]
 - Pattern -> CastOn* [Turn] Row*
