@@ -16,5 +16,5 @@
 *how to express cables?*
 
 ##Rules
-Row -> T* [Turn]
-Pattern -> CastOn* [Turn] Row*
+- Row -> T* [Turn]
+- Pattern -> CastOn* [Turn] Row*
