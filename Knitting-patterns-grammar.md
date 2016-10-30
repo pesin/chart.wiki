@@ -9,7 +9,12 @@
 * SP - slip purlwise
 * MK - make knit
 * MP - make purl
+* Bind off K
+* Bind off P
+* Cast on
 
-*cables?*
+*how to express cables?*
 
-
+##Rules
+Row -> T* [Turn]
+Pattern -> CastOn* [Turn] Row*
