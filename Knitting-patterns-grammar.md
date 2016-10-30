@@ -21,7 +21,8 @@
 
 ##Rules
 - Row -> T* [Turn]
-- Pattern -> CastOn* [Turn] Row*
+- Pattern -> [CastOn*] [Turn] Row*
+- Pattern -> Pattern*
 
 #References
 1. [Josef Fruehwald, Prolegomena to a Grammar of Knitting](https://jofrhwld.github.io/papers/knitting.pdf)
